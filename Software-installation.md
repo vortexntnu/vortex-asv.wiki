@@ -3,7 +3,6 @@
 * Docker
 
 ## Installation (docker)
-## 1. Installation ##
 Install Docker and docker-compose:  
 ```bash
 sudo apt-get update && sudo apt-get install apt-transport-https ca-certificates curl gnupg lsb-release
