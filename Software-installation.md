@@ -1,7 +1,6 @@
 # Vortex-ASV installation
 ## Prerequisites
 * Docker
-* 
 
 ## Installation (docker)
 ## 1. Installation ##
