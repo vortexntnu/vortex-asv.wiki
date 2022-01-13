@@ -34,7 +34,7 @@ sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
 	mkdir -p ~/asv_ws/src && cd ~/asv_ws
 	```
 
-## Step 2: Download the required repositories and dependencies
+## Download the required repositories and dependencies
 
 1. Enter the folder where you want to clone the repository:
 	```bash
